@@ -233,14 +233,14 @@ body {
   font-size: 14px;
   color: #8b4513;
   letter-spacing: 2px;
-  margin-bottom: 15px;
+  margin-bottom: 24px;
   font-weight: 600;
 }
 
 .result-title {
   font-size: 52px;
   font-weight: 700;
-  margin: 15px 0;
+  margin: 20px 0 40px;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
 }
 
@@ -248,12 +248,12 @@ body {
   font-size: 14px;
   color: #333;
   line-height: 1.8;
-  margin: 15px 0;
+  margin: 0 0 26px;
   letter-spacing: 1px;
 }
 
 .fortune-detail {
-  margin-top: 20px;
+  margin-top: 0;
   text-align: left;
   color: #333;
   font-size: 12px;
@@ -261,14 +261,18 @@ body {
 }
 
 .fortune-detail p {
-  margin: 10px 0;
+  margin: 0 0 22px;
+}
+
+.fortune-detail p:last-child {
+  margin-bottom: 0;
 }
 
 .fortune-detail strong {
   display: block;
   color: #8b4513;
   font-size: 12px;
-  margin-bottom: 2px;
+  margin-bottom: 8px;
 }
 
 .fortune-detail span {
@@ -276,7 +280,7 @@ body {
 }
 
 .paper-footer {
-  margin-top: 15px;
+  margin-top: 26px;
   padding-top: 15px;
   border-top: 1px dashed #d4af37;
   font-size: 11px;
